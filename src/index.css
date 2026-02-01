@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-gray-900;
+  }
+}
+
+@media print {
+  body {
+    background-color: white !important;
+  }
+
+  .print-summary {
+    background-color: white !important;
+  }
+
+  * {
+    color: #111827 !important;
+  }
+
+  .bg-gray-800 {
+    background-color: #1f2937 !important;
+    color: white !important;
+  }
+}
